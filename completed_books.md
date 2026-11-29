@@ -93,3 +93,4 @@
 | 87 | 2026-11-29 | 2026-11-29_075631_vox_shakti_peeth_vaidyanath_jayadurga | Unknown | Productivity & Wisdom | https://youtu.be/RA1GxaObdDk |
 | 88 | 2026-11-29 | 2026-11-29_115707_vox_devnarayan_bhagwan_miracle | Unknown | Productivity & Wisdom | https://youtu.be/mt0q3sFttcA |
 | 89 | 2026-11-29 | 2026-11-29_125550_vox_mehandipur_balaji_miracle | Unknown | Productivity & Wisdom | https://youtu.be/OtFzZzCCAKo |
+| 90 | 2026-11-29 | 2026-11-29_154304_vox_shakti_peeth_vimala_puri | Unknown | Productivity & Wisdom | https://youtu.be/SdksTOpKmMo |
