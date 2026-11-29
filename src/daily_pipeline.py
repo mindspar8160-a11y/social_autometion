@@ -385,8 +385,10 @@ def run_vox_pipeline(a, voice_cfg, custom_script=None):
                 }
         else:
             st_only = geo_places.detect_state(sc_txt)
+            if isinstance(st_only, dict):
+                st_only = st_only.get("state")
             if st_only:
-                entry["state"] = st_only
+                entry["state"] = str(st_only)
         vox_scenes.append(entry)
 
     props_path = (work / "vox_props.json").resolve()

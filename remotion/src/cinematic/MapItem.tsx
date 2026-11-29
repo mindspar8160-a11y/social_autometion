@@ -36,7 +36,7 @@ const HI: Record<string, string> = {
   "Nagaland": "नागालैंड", "Manipur": "मणिपुर", "Meghalaya": "मेघालय", "Mizoram": "मिज़ोरम", "Tripura": "त्रिपुरा",
 };
 export const findState = (q?: string): string | undefined => {
-  if (!q) return undefined;
+  if (!q || typeof q !== "string") return undefined;
   const t = q.trim().toLowerCase();
   const exact = ST.find((s) => s.n.toLowerCase() === t);
   if (exact) return exact.n;
