@@ -89,3 +89,4 @@
 | 83 | 2026-11-28 | 2026-11-28_035329_pf_veer_tejaji_vachan | Unknown | Productivity & Wisdom | https://youtu.be/iuoIz2vnqwk |
 | 84 | 2026-11-28 | 2026-11-28_075401_pf_rani_durgavati_gondwana | Unknown | Productivity & Wisdom | https://youtu.be/2GjaFIuXK6Q |
 | 85 | 2026-11-28 | 2026-11-28_115413_hf_harbhuji_sankhla_jodhpur | Unknown | Productivity & Wisdom | https://youtu.be/WpPore8BE-M |
+| 86 | 2026-11-29 | 🔱 🔱 समुद्र तट पर पहला ज्योतिर्लिंग: सोमनाथ की अमर गाथा #Shorts #Somnath #Gujarat | Unknown | Self Improvement | https://youtu.be/HU-JVHUOGu8 |
