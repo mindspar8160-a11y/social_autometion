@@ -372,7 +372,8 @@ def run_vox_pipeline(a, voice_cfg, custom_script=None):
         }
         if sc.get("words"):
             entry["words"] = sc["words"]
-        sc_geo = geo_places.find_place(f"{entry['heading']} {entry['tts_text']} {entry['narration']}")
+        sc_txt = f"{entry['heading']} {entry['tts_text']} {entry['narration']}"
+        sc_geo = geo_places.detect_place(sc_txt)
         if sc_geo:
             if sc_geo.get("state"):
                 entry["state"] = sc_geo["state"]
@@ -382,6 +383,10 @@ def run_vox_pipeline(a, voice_cfg, custom_script=None):
                     "lat": sc_geo["lat"],
                     "lon": sc_geo["lon"],
                 }
+        else:
+            st_only = geo_places.detect_state(sc_txt)
+            if st_only:
+                entry["state"] = st_only
         vox_scenes.append(entry)
 
     props_path = (work / "vox_props.json").resolve()
