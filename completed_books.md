@@ -98,3 +98,4 @@
 | 92 | 2026-11-30 | 2026-11-30_041321_vox_padmanabhaswamy_vault_b_mystery | Unknown | Productivity & Wisdom | https://youtu.be/Vz4yeulZYGc |
 | 93 | 2026-11-30 | 2026-11-30_080525_vox_shakti_peeth_bhabanipur | Unknown | Productivity & Wisdom | https://youtu.be/KDWuLMBGr18 |
 | 94 | 2026-11-30 | 2026-11-30_090832_vox_shakti_peeth_srisailam | Unknown | Productivity & Wisdom | https://youtu.be/6uf9u1F4390 |
+| 95 | 2026-11-30 | 2026-11-30_120612_vox_krishna_sudarshan_chakra_secret | Unknown | Productivity & Wisdom | https://youtu.be/c9e41NyQY18 |
