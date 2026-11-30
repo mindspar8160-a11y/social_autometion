@@ -95,4 +95,4 @@
 | 89 | 2026-11-29 | 2026-11-29_125550_vox_mehandipur_balaji_miracle | Unknown | Productivity & Wisdom | https://youtu.be/OtFzZzCCAKo |
 | 90 | 2026-11-29 | 2026-11-29_154304_vox_shakti_peeth_vimala_puri | Unknown | Productivity & Wisdom | https://youtu.be/SdksTOpKmMo |
 | 91 | 2026-11-29 | 2026-11-29_155712_vox_dwarka_underwater_golden_city | Unknown | Productivity & Wisdom | https://youtu.be/qn3ntQCIMJs |
-| 92 | 2026-11-30 | 2026-11-30_040511_vox_meghnad_nikumbhila_yajna_power | Unknown | Productivity & Wisdom | https://youtu.be/LJrXLyt5-28 |
+| 92 | 2026-11-30 | 2026-11-30_041321_vox_padmanabhaswamy_vault_b_mystery | Unknown | Productivity & Wisdom | https://youtu.be/Vz4yeulZYGc |
