@@ -102,3 +102,4 @@
 | 96 | 2026-11-30 | 2026-11-30_130948_vox_shakti_peeth_tara_tarini | Unknown | Productivity & Wisdom | https://youtu.be/00gkADM8q_w |
 | 97 | 2026-11-30 | 2026-11-30_160952_vox_gogaji_chauhan_veergatha | Unknown | Productivity & Wisdom | https://youtu.be/jZf4c7SlV1o |
 | 98 | 2026-12-01 | 2026-12-01_045827_vox_stambheshwar_mahadev_sea_submerged | Unknown | Productivity & Wisdom | https://youtu.be/PvM-f1F55d4 |
+| 99 | 2026-12-01 | 2026-12-01_085819_vox_brihadisvara_temple_granite_mystery | Unknown | Productivity & Wisdom | https://youtu.be/zSt5fNLG6eI |
