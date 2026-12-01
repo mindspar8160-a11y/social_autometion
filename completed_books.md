@@ -104,3 +104,4 @@
 | 98 | 2026-12-01 | 2026-12-01_045827_vox_stambheshwar_mahadev_sea_submerged | Unknown | Productivity & Wisdom | https://youtu.be/PvM-f1F55d4 |
 | 99 | 2026-12-01 | 2026-12-01_085819_vox_brihadisvara_temple_granite_mystery | Unknown | Productivity & Wisdom | https://youtu.be/zSt5fNLG6eI |
 | 100 | 2026-12-01 | 2026-12-01_125826_vox_shakti_peeth_ratnavali | Unknown | Productivity & Wisdom | https://youtu.be/kr9tB7fLC74 |
+| 101 | 2026-12-01 | 2026-12-01_140443_vox_puri_jagannath_mysteries | Unknown | Productivity & Wisdom | https://youtu.be/6iboqnYOle4 |
