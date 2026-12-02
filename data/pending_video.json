@@ -1,22 +1,23 @@
 {
-  "dir_name": "2026-12-01_140443_vox_puri_jagannath_mysteries",
-  "file_id": "BAACAgUAAxkDAAID4WsO1NHdCsOd78SZkPjGzwLij5joAAKKKQACy5J4VNV26LQnxa8VPQQ",
-  "file_unique_id": "AgADiikAAsuSeFQ",
-  "message_id": 993,
-  "caption": "🎬 *New Reel Ready for Review!*\n\n🔱 *🔱 Puri Jagannath: Hawa Ke Vipreeti Dhvaja Ka Rahasya #Shorts #Jagannath #Odisha*\n\n🎨 *MindSpark SVG VoxEditorial Shorts*\n📖 *Topic:* पुरी जगन्नाथ: हवा के विपरीत लहराती ध्वजा और महाप्रसाद का रहस्य\n⏱️ *Duration:* 51.8s | 9:16 Vertical\n🎙️ Voice: edge-tts 10/10 | fallback: voicestudio failed (No module named omnivoice.models) | hi-IN-MadhurNeural\n\n👉 Tap *PASS* button to upload immediately to YouTube!",
+  "dir_name": "2026-12-02_050230_vox_aai_khodiyar_magarmach_sawari",
+  "file_id": "BAACAgUAAxkDAAID9GsPpvyQMpnwIEwcagozpSlKlsc6AAIkIgACy5KAVIsaLOp8Y_CsPQQ",
+  "file_unique_id": "AgADJCIAAsuSgFQ",
+  "message_id": 1012,
+  "caption": "🎬 *New Reel Ready for Review!*\n\n🔱 *🔱 आई खोडियार का मगरमच्छ सफर: अमृत कथा #Shorts #Khodiyar #Gujarat*\n\n🎨 *MindSpark SVG VoxEditorial Shorts*\n📖 *Topic:* आई खोडियार और मगरमच्छ की सवारी: पाटन के राजा और 7 बहनों की गाथा\n⏱️ *Duration:* 40.1s | 9:16 Vertical\n🎙️ Voice: edge-tts 10/10 | fallback: voicestudio failed (No module named omnivoice.models) | hi-IN-MadhurNeural\n\n👉 Tap *PASS* button to upload immediately to YouTube!",
   "meta": {
     "mode": "myth",
     "engine": "vox",
-    "topic": "पुरी जगन्नाथ: हवा के विपरीत लहराती ध्वजा और महाप्रसाद का रहस्य",
-    "title": "🔱 Puri Jagannath: Hawa Ke Vipreeti Dhvaja Ka Rahasya #Shorts #Jagannath #Odisha",
-    "description": "पुरी जगन्नाथ: हवा के विपरीत लहराती ध्वजा और महाप्रसाद का रहस्य\n\n#JaiShriRam #Ramayan #Ayodhya #Mandir #HinduTemple #TempleOfIndia #Mystery #Miracle #UnsolvedMystery #Viral #Trending #Reels #YouTubeShorts #HinduMythology #SanatanDharma #IndianMythology #Hinduism #Mahadev #HarHarMahadev #Shiva\n\n🔔 Subscribe MindSpark for daily Hindi mythology shorts.",
+    "topic": "आई खोडियार और मगरमच्छ की सवारी: पाटन के राजा और 7 बहनों की गाथा",
+    "title": "🔱 आई खोडियार का मगरमच्छ सफर: अमृत कथा #Shorts #Khodiyar #Gujarat",
+    "description": "आई खोडियार और मगरमच्छ की सवारी: पाटन के राजा और 7 बहनों की गाथा\n\n#DeviMaa #MataRani #Navratri #Mandir #HinduTemple #TempleOfIndia #Mystery #Miracle #UnsolvedMystery #Viral #Trending #Reels #YouTubeShorts #HinduMythology #SanatanDharma #IndianMythology #Hinduism #Mahadev #HarHarMahadev #Shiva\n\n🔔 Subscribe MindSpark for daily Hindi mythology shorts.",
     "tags": [
-      "Jagannath",
-      "Odisha",
-      "JaiShriRam",
-      "jai shri ram",
-      "Ramayan",
-      "Ayodhya",
+      "Khodiyar",
+      "Gujarat",
+      "DeviMaa",
+      "devi maa",
+      "MataRani",
+      "mata rani",
+      "Navratri",
       "Mandir",
       "HinduTemple",
       "hindu temple",
@@ -46,17 +47,17 @@
       "Bhakti",
       "IndianHistory",
       "indian history",
-      "पुरी जगन्नाथ: हवा के विपरीत लहराती ध्वजा और महाप्रसाद का रहस्य"
+      "आई खोडियार और मगरमच्छ की सवारी: पाटन के राजा और 7 बहनों की गाथा"
     ],
     "privacy": "public",
-    "seed": 878187,
+    "seed": 744961,
     "scenes_count": 10,
     "hashtags_list": [
-      "#Jagannath",
-      "#Odisha",
-      "#JaiShriRam",
-      "#Ramayan",
-      "#Ayodhya",
+      "#Khodiyar",
+      "#Gujarat",
+      "#DeviMaa",
+      "#MataRani",
+      "#Navratri",
       "#Mandir",
       "#HinduTemple",
       "#TempleOfIndia",
@@ -79,7 +80,7 @@
       "#IndianHistory"
     ]
   },
-  "timestamp": 1796134097,
+  "timestamp": 1796187901,
   "status": "pending_review",
-  "run_id": "46662182740"
+  "run_id": "46813814539"
 }
