@@ -108,3 +108,4 @@
 | 102 | 2026-12-02 | 2026-12-02_050230_vox_aai_khodiyar_magarmach_sawari | Unknown | Productivity & Wisdom | https://youtu.be/1zH-T6LSSos |
 | 103 | 2026-12-02 | 2026-12-02_090256_vox_ayyappa_birth | Unknown | Productivity & Wisdom | https://youtu.be/NL_-Gxa1AYQ |
 | 104 | 2026-12-02 | 2026-12-02_100531_vox_shakti_peeth_kanyakumari | Unknown | Productivity & Wisdom | https://youtu.be/gPOuNGKLrIE |
+| 105 | 2026-12-03 | 2026-12-03_050615_vox_krishna_makhan_brahmand | Unknown | Productivity & Wisdom | https://youtu.be/hSoYipYAah4 |
