@@ -115,4 +115,4 @@
 | 109 | 2026-12-04 | 2026-12-04_081524_vox_shakti_peeth_viraat_nagar | Unknown | Productivity & Wisdom | https://youtu.be/XNjvBNKGAq8 |
 | 110 | 2026-12-04 | 2026-12-04_121545_vox_jyotirlinga_omkareshwar | Unknown | Productivity & Wisdom | https://youtu.be/bGdjKPrHr8I |
 | 111 | 2026-12-04 | 2026-12-04_131518_vox_suheldev_bahraich_battle | Unknown | Productivity & Wisdom | https://youtu.be/DAr-s5wP4lI |
-| 112 | 2026-12-04 | 2026-12-04_161820_vox_veer_tejaji_vachan | Unknown | Productivity & Wisdom | https://youtu.be/e7gFHNYIlxw |
+| 112 | 2026-12-04 | 2026-12-04_163131_vox_karni_mata_deshnoke | Unknown | Productivity & Wisdom | https://youtu.be/8DzlvuMkaQ0 |
