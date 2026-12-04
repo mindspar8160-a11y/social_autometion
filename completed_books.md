@@ -111,4 +111,4 @@
 | 105 | 2026-12-03 | 2026-12-03_051853_vox_krishna_janma_kamsa | Unknown | Productivity & Wisdom | https://youtu.be/1hp4nFj4frQ |
 | 106 | 2026-12-03 | 2026-12-03_090647_vox_meghnad_nikumbhila_yajna_power | Unknown | Productivity & Wisdom | https://youtu.be/4e8aFZJZApA |
 | 107 | 2026-12-03 | 2026-12-03_130739_vox_veer_vachhara_dada | Unknown | Productivity & Wisdom | https://youtu.be/TMxrB5AKYEA |
-| 108 | 2026-12-04 | 2026-12-04_041636_vox_konark_sun_temple_magnet | Unknown | Productivity & Wisdom | https://youtu.be/UfjCmkXjTso |
+| 108 | 2026-12-04 | 2026-12-04_042651_vox_iravan_sacrifice_kurukshetra | Unknown | Productivity & Wisdom | https://youtu.be/bb6SFa2YSCw |
