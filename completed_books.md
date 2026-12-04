@@ -114,3 +114,4 @@
 | 108 | 2026-12-04 | 2026-12-04_042651_vox_iravan_sacrifice_kurukshetra | Unknown | Productivity & Wisdom | https://youtu.be/bb6SFa2YSCw |
 | 109 | 2026-12-04 | 2026-12-04_081524_vox_shakti_peeth_viraat_nagar | Unknown | Productivity & Wisdom | https://youtu.be/XNjvBNKGAq8 |
 | 110 | 2026-12-04 | 2026-12-04_121545_vox_jyotirlinga_omkareshwar | Unknown | Productivity & Wisdom | https://youtu.be/bGdjKPrHr8I |
+| 111 | 2026-12-04 | 2026-12-04_131518_vox_suheldev_bahraich_battle | Unknown | Productivity & Wisdom | https://youtu.be/DAr-s5wP4lI |
