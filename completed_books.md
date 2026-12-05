@@ -116,3 +116,4 @@
 | 110 | 2026-12-04 | 2026-12-04_121545_vox_jyotirlinga_omkareshwar | Unknown | Productivity & Wisdom | https://youtu.be/bGdjKPrHr8I |
 | 111 | 2026-12-04 | 2026-12-04_131518_vox_suheldev_bahraich_battle | Unknown | Productivity & Wisdom | https://youtu.be/DAr-s5wP4lI |
 | 112 | 2026-12-04 | 2026-12-04_163131_vox_karni_mata_deshnoke | Unknown | Productivity & Wisdom | https://youtu.be/8DzlvuMkaQ0 |
+| 113 | 2026-12-05 | 2026-12-05_035814_vox_baji_prabhu_pawankhind_battle | Unknown | Productivity & Wisdom | https://youtu.be/ceXIWKsaQiw |
