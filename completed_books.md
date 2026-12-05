@@ -118,3 +118,4 @@
 | 112 | 2026-12-04 | 2026-12-04_163131_vox_karni_mata_deshnoke | Unknown | Productivity & Wisdom | https://youtu.be/8DzlvuMkaQ0 |
 | 113 | 2026-12-05 | 2026-12-05_035814_vox_baji_prabhu_pawankhind_battle | Unknown | Productivity & Wisdom | https://youtu.be/ceXIWKsaQiw |
 | 114 | 2026-12-05 | 2026-12-05_075850_vox_shakti_peeth_nainativu | Unknown | Productivity & Wisdom | https://youtu.be/iC3iR-RsWG0 |
+| 115 | 2026-12-05 | 2026-12-05_115923_vox_vrishaketu_karna_son | Unknown | Productivity & Wisdom | https://youtu.be/fTQyf7fCc74 |
