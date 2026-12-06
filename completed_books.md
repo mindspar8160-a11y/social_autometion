@@ -121,4 +121,4 @@
 | 115 | 2026-12-05 | 2026-12-05_115923_vox_vrishaketu_karna_son | Unknown | Productivity & Wisdom | https://youtu.be/fTQyf7fCc74 |
 | 116 | 2026-12-05 | 2026-12-05_154416_vox_rameshwaram_sand_lingam_ramayan | Unknown | Productivity & Wisdom | https://youtu.be/urmmQ0lRg_U |
 | 117 | 2026-12-05 | 2026-12-05_155904_vox_dhruv_tara | Unknown | Productivity & Wisdom | https://youtu.be/Q37_Y-FqNlw |
-| 118 | 2026-12-06 | 2026-12-06_035505_vox_tanaji_malusare_kondhana | Unknown | Productivity & Wisdom | https://youtu.be/YP5EKzmmmOY |
+| 118 | 2026-12-06 | 2026-12-06_040533_vox_shakti_peeth_hinglaj | Unknown | Productivity & Wisdom | https://youtu.be/b8GaBmpbJ9U |
