@@ -123,3 +123,4 @@
 | 117 | 2026-12-05 | 2026-12-05_155904_vox_dhruv_tara | Unknown | Productivity & Wisdom | https://youtu.be/Q37_Y-FqNlw |
 | 118 | 2026-12-06 | 2026-12-06_040533_vox_shakti_peeth_hinglaj | Unknown | Productivity & Wisdom | https://youtu.be/b8GaBmpbJ9U |
 | 119 | 2026-12-06 | 2026-12-06_115535_vox_shakti_peeth_kankalitala | Unknown | Productivity & Wisdom | https://youtu.be/EVfWwmRGJXs |
+| 120 | 2026-12-06 | 2026-12-06_125502_vox_kashi_kalbhairav_kotwal | Unknown | Productivity & Wisdom | https://youtu.be/Tk2m9yzmEl0 |
