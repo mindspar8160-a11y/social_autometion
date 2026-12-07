@@ -129,3 +129,4 @@
 | 123 | 2026-12-07 | 2026-12-07_080506_vox_tanaji_malusare_kondhana | Unknown | Productivity & Wisdom | https://youtu.be/Ib2QwitsXKg |
 | 124 | 2026-12-07 | 2026-12-07_090910_vox_ashwatthama_mani_curse | Unknown | Productivity & Wisdom | https://youtu.be/LSoe7Bpsmm4 |
 | 125 | 2026-12-07 | 2026-12-07_120520_vox_shakti_peeth_bakreshwar | Unknown | Productivity & Wisdom | https://youtu.be/_SjA4bdBzPE |
+| 126 | 2026-12-07 | 2026-12-07_130948_vox_stambheshwar_mahadev_sea | Unknown | Productivity & Wisdom | https://youtu.be/kRZ9DaOBvKA |
