@@ -125,3 +125,4 @@
 | 119 | 2026-12-06 | 2026-12-06_115535_vox_shakti_peeth_kankalitala | Unknown | Productivity & Wisdom | https://youtu.be/EVfWwmRGJXs |
 | 120 | 2026-12-06 | 2026-12-06_125502_vox_kashi_kalbhairav_kotwal | Unknown | Productivity & Wisdom | https://youtu.be/Tk2m9yzmEl0 |
 | 121 | 2026-12-06 | 2026-12-06_154353_vox_babruvahana_arjuna_battle | Unknown | Productivity & Wisdom | https://youtu.be/BzA7FtpUaTs |
+| 122 | 2026-12-07 | 2026-12-07_040457_vox_ellora_kailash_temple_mystery | Unknown | Productivity & Wisdom | https://youtu.be/zL32DlxKT0k |
