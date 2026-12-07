@@ -127,3 +127,4 @@
 | 121 | 2026-12-06 | 2026-12-06_154353_vox_babruvahana_arjuna_battle | Unknown | Productivity & Wisdom | https://youtu.be/BzA7FtpUaTs |
 | 122 | 2026-12-07 | 2026-12-07_041619_vox_karna_kavach_kundal_daan | Unknown | Productivity & Wisdom | https://youtu.be/7pIpWBS-rZM |
 | 123 | 2026-12-07 | 2026-12-07_080506_vox_tanaji_malusare_kondhana | Unknown | Productivity & Wisdom | https://youtu.be/Ib2QwitsXKg |
+| 124 | 2026-12-07 | 2026-12-07_090910_vox_ashwatthama_mani_curse | Unknown | Productivity & Wisdom | https://youtu.be/LSoe7Bpsmm4 |
