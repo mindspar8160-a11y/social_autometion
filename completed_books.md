@@ -133,3 +133,4 @@
 | 127 | 2026-12-07 | 2026-12-07_161900_vox_baba_ramdevji_runicha | Unknown | Productivity & Wisdom | https://youtu.be/OnTGV3TC-1w |
 | 128 | 2026-12-08 | 2026-12-08_040935_vox_aalha_udal_52_battles | Unknown | Productivity & Wisdom | https://youtu.be/dQ_705tZCKc |
 | 129 | 2026-12-08 | 2026-12-08_120025_vox_wiki_2898 | Unknown | Productivity & Wisdom | https://youtu.be/mgWTgMww3l0 |
+| 130 | 2026-12-08 | 2026-12-08_160037_vox_jyotirlinga_bhimashankar | Unknown | Productivity & Wisdom | https://youtu.be/aVDMVYD4QP8 |
