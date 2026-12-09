@@ -136,3 +136,4 @@
 | 130 | 2026-12-08 | 2026-12-08_161503_vox_kashi_vishwanath_manikarnika_secret | Unknown | Productivity & Wisdom | https://youtu.be/jgnUEpmjgbw |
 | 131 | 2026-12-09 | 2026-12-09_043517_vox_ellora_kailash_temple_mystery | Unknown | Productivity & Wisdom | https://youtu.be/itTA1Vl3gtE |
 | 132 | 2026-12-09 | 2026-12-09_082617_vox_aai_khodiyar_magarmach_sawari | Unknown | Productivity & Wisdom | https://youtu.be/Ggl9dfBIcyc |
+| 133 | 2026-12-09 | 2026-12-09_093826_vox_jyotirlinga_nageshwar | Unknown | Productivity & Wisdom | https://youtu.be/Czv90DRtMIo |
