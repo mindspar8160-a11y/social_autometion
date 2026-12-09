@@ -139,3 +139,4 @@
 | 133 | 2026-12-09 | 2026-12-09_093826_vox_jyotirlinga_nageshwar | Unknown | Productivity & Wisdom | https://youtu.be/Czv90DRtMIo |
 | 134 | 2026-12-09 | 2026-12-09_122620_vox_jyotirlinga_mahakaleshwar | Unknown | Productivity & Wisdom | https://youtu.be/24G-4VLmjdE |
 | 135 | 2026-12-09 | 2026-12-09_132844_vox_kamakhya_ambubachi_mela | Unknown | Productivity & Wisdom | https://youtu.be/V5ReZBm887s |
+| 136 | 2026-12-09 | 2026-12-09_162724_vox_shakti_peeth_mithila | Unknown | Productivity & Wisdom | https://youtu.be/XWjmStlv5Tg |
