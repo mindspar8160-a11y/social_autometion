@@ -143,3 +143,4 @@
 | 137 | 2026-12-10 | 2026-12-10_045550_vox_veer_vachhara_dada_sheesh_daan | Unknown | Productivity & Wisdom | https://youtu.be/eE8cOm-aSJA |
 | 138 | 2026-12-10 | 2026-12-10_084547_vox_konark_sun_temple_magnet | Unknown | Productivity & Wisdom | https://youtu.be/vPtP6PCmSkI |
 | 139 | 2026-12-10 | 2026-12-10_094322_vox_shakti_peeth_manibandh_pushkar | Unknown | Productivity & Wisdom | https://youtu.be/Yb_zBle7ERE |
+| 140 | 2026-12-10 | 2026-12-10_124640_vox_stambheshwar_mahadev_sea_submerged | Unknown | Productivity & Wisdom | https://youtu.be/TAYSfAuJn3A |
