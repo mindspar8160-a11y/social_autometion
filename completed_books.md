@@ -145,4 +145,4 @@
 | 139 | 2026-12-10 | 2026-12-10_094322_vox_shakti_peeth_manibandh_pushkar | Unknown | Productivity & Wisdom | https://youtu.be/Yb_zBle7ERE |
 | 140 | 2026-12-10 | 2026-12-10_124640_vox_stambheshwar_mahadev_sea_submerged | Unknown | Productivity & Wisdom | https://youtu.be/TAYSfAuJn3A |
 | 141 | 2026-12-10 | 2026-12-10_134042_vox_ashwatthama_curse_immortal | Unknown | Productivity & Wisdom | https://youtu.be/lIlic-xc1K4 |
-| 142 | 2026-12-11 | 2026-12-11_043836_vox_shakti_peeth_danteshwari | Unknown | Productivity & Wisdom | https://youtu.be/y8FfWrGyoKc |
+| 142 | 2026-12-11 | 2026-12-11_044907_vox_shakti_peeth_naina_devi | Unknown | Productivity & Wisdom | https://youtu.be/fg-3gMOPANk |
