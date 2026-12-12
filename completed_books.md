@@ -151,3 +151,4 @@
 | 145 | 2026-12-11 | 2026-12-11_163231_vox_bahuchara_mata_shakti | Unknown | Productivity & Wisdom | https://youtu.be/znWzmvF-ahA |
 | 146 | 2026-12-12 | 2026-12-12_044401_vox_shakti_peeth_kiriteshwari | Unknown | Productivity & Wisdom | https://youtu.be/GYC-oei4tqM |
 | 147 | 2026-12-12 | 2026-12-12_083339_vox_shakti_peeth_tarapith | Unknown | Productivity & Wisdom | https://youtu.be/JyItwgzY8aA |
+| 148 | 2026-12-12 | 2026-12-12_155948_vox_hadi_rani_chundawat_sacrifice | Unknown | Productivity & Wisdom | https://youtu.be/m3R3NsZGWyo |
