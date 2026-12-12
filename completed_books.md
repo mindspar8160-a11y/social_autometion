@@ -149,3 +149,4 @@
 | 143 | 2026-12-11 | 2026-12-11_083920_vox_baji_prabhu_pawankhind_battle | Unknown | Productivity & Wisdom | https://youtu.be/ikaEN5lSJN8 |
 | 144 | 2026-12-11 | 2026-12-11_123931_vox_jyotirlinga_bhimashankar | Unknown | Productivity & Wisdom | https://youtu.be/LXe5gm_YN7c |
 | 145 | 2026-12-11 | 2026-12-11_163231_vox_bahuchara_mata_shakti | Unknown | Productivity & Wisdom | https://youtu.be/znWzmvF-ahA |
+| 146 | 2026-12-12 | 2026-12-12_043412_vox_ujjain_mahakaleshwar_bhasma_aarti | Unknown | Productivity & Wisdom | https://youtu.be/RjpN-ha17k0 |
