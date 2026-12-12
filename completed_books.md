@@ -150,3 +150,4 @@
 | 144 | 2026-12-11 | 2026-12-11_123931_vox_jyotirlinga_bhimashankar | Unknown | Productivity & Wisdom | https://youtu.be/LXe5gm_YN7c |
 | 145 | 2026-12-11 | 2026-12-11_163231_vox_bahuchara_mata_shakti | Unknown | Productivity & Wisdom | https://youtu.be/znWzmvF-ahA |
 | 146 | 2026-12-12 | 2026-12-12_044401_vox_shakti_peeth_kiriteshwari | Unknown | Productivity & Wisdom | https://youtu.be/GYC-oei4tqM |
+| 147 | 2026-12-12 | 2026-12-12_083339_vox_shakti_peeth_tarapith | Unknown | Productivity & Wisdom | https://youtu.be/JyItwgzY8aA |
