@@ -155,3 +155,4 @@
 | 149 | 2026-12-13 | 2026-12-13_045751_vox_shakti_peeth_danteshwari | Unknown | Productivity & Wisdom | https://youtu.be/SkGWWr0Lr3Q |
 | 150 | 2026-12-13 | 2026-12-13_084716_vox_venkateswara_tirupati | Unknown | Productivity & Wisdom | https://youtu.be/vx1_qWqPWeY |
 | 151 | 2026-12-13 | 2026-12-13_124739_vox_ghatotkacha_amogh_shakti | Unknown | Productivity & Wisdom | https://youtu.be/Oiar6AixzyY |
+| 152 | 2026-12-13 | 2026-12-13_160158_vox_barbarik_three_arrows_khatu_shyam | Unknown | Productivity & Wisdom | https://youtu.be/xP4A-qey6go |
