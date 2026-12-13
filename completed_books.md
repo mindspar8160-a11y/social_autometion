@@ -153,3 +153,4 @@
 | 147 | 2026-12-12 | 2026-12-12_083339_vox_shakti_peeth_tarapith | Unknown | Productivity & Wisdom | https://youtu.be/JyItwgzY8aA |
 | 148 | 2026-12-12 | 2026-12-12_155948_vox_hadi_rani_chundawat_sacrifice | Unknown | Productivity & Wisdom | https://youtu.be/m3R3NsZGWyo |
 | 149 | 2026-12-13 | 2026-12-13_045751_vox_shakti_peeth_danteshwari | Unknown | Productivity & Wisdom | https://youtu.be/SkGWWr0Lr3Q |
+| 150 | 2026-12-13 | 2026-12-13_084716_vox_venkateswara_tirupati | Unknown | Productivity & Wisdom | https://youtu.be/vx1_qWqPWeY |
