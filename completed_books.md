@@ -157,3 +157,4 @@
 | 151 | 2026-12-13 | 2026-12-13_124739_vox_ghatotkacha_amogh_shakti | Unknown | Productivity & Wisdom | https://youtu.be/Oiar6AixzyY |
 | 152 | 2026-12-13 | 2026-12-13_160158_vox_barbarik_three_arrows_khatu_shyam | Unknown | Productivity & Wisdom | https://youtu.be/xP4A-qey6go |
 | 153 | 2026-12-14 | 2026-12-14_045900_vox_sati_daksha_yagya | Unknown | Productivity & Wisdom | https://youtu.be/Mxypv57R5PM |
+| 154 | 2026-12-14 | 2026-12-14_100104_vox_wiki_ | Unknown | Productivity & Wisdom | https://youtu.be/WNTX0uAqE6A |
