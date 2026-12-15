@@ -1,15 +1,15 @@
 {
-  "dir_name": "2026-12-15_043442_vox_barbarika_khatu_shyam_sheesh",
-  "file_id": "BAACAgUAAxkDAAIElmsgxEk71C-3ack_jxeZiman-P0zAAI5IAACvqUBVQn88OmGryU-PQQ",
-  "file_unique_id": "AgADOSAAAr6lAVU",
-  "message_id": 1174,
-  "caption": "🎬 *New Reel Ready for Review!*\n\n🔱 *🔱 Bhurburik: 3 Baanon Se Mahabharat Khatam? | Khatu Shyam Ji #Shorts #Kurukshetra #Haryana*\n\n🎨 *MindSpark SVG VoxEditorial Shorts*\n📖 *Topic:* खाटू श्याम जी (बर्बरीक): तीन बाणों से कुरुक्षेत्र जीतने वाला शीशदानी\n⏱️ *Duration:* 59.5s | 9:16 Vertical\n🎙️ Voice: edge-tts 10/10 | fallback: voicestudio failed (No module named omnivoice.models) | hi-IN-MadhurNeural\n\n👉 Tap *PASS* button to upload immediately to YouTube!",
+  "dir_name": "2026-12-15_044504_vox_barbarika_khatu_shyam_sheesh",
+  "file_id": "BAACAgUAAxkDAAIEmGsgxn_eGZzWFZLzzf5xkUTw9sGhAAJBIAACvqUBVcSJJ8WJUTCmPQQ",
+  "file_unique_id": "AgADQSAAAr6lAVU",
+  "message_id": 1176,
+  "caption": "🎬 *New Reel Ready for Review!*\n\n🔱 *🔱 तीन बाणों से युद्ध जीतने वाला योद्धा | बर्बरीक की कथा #Shorts #Kurukshetra #Haryana*\n\n🎨 *MindSpark SVG VoxEditorial Shorts*\n📖 *Topic:* खाटू श्याम जी (बर्बरीक): तीन बाणों से कुरुक्षेत्र जीतने वाला शीशदानी\n⏱️ *Duration:* 45.0s | 9:16 Vertical\n🎙️ Voice: edge-tts 10/10 | fallback: voicestudio failed (No module named omnivoice.models) | hi-IN-MadhurNeural\n\n👉 Tap *PASS* button to upload immediately to YouTube!",
   "meta": {
     "mode": "myth",
     "engine": "vox",
     "topic": "खाटू श्याम जी (बर्बरीक): तीन बाणों से कुरुक्षेत्र जीतने वाला शीशदानी",
-    "title": "🔱 Bhurburik: 3 Baanon Se Mahabharat Khatam? | Khatu Shyam Ji #Shorts #Kurukshetra #Haryana",
-    "description": "खाटू श्याम जी (बर्बरीक): तीन बाणों से कुरुक्षेत्र जीतने वाला शीशदानी\n\n#Krishna #JaiShriKrishna #Radhe #Mahabharat #BhagavadGita #IndianHistory #Veer #Bravery #Mandir #HinduTemple #TempleOfIndia #Mystery #Miracle #Viral #Trending #Reels #YouTubeShorts #HinduMythology #SanatanDharma #IndianMythology\n\n🔔 Subscribe MindSpark for daily Hindi mythology shorts.",
+    "title": "🔱 तीन बाणों से युद्ध जीतने वाला योद्धा | बर्बरीक की कथा #Shorts #Kurukshetra #Haryana",
+    "description": "खाटू श्याम जी (बर्बरीक): तीन बाणों से कुरुक्षेत्र जीतने वाला शीशदानी\n\n#Krishna #JaiShriKrishna #Radhe #Mahabharat #BhagavadGita #IndianHistory #Veer #Bravery #Mystery #Miracle #UnsolvedMystery #Viral #Trending #Reels #YouTubeShorts #HinduMythology #SanatanDharma #IndianMythology #Hinduism #Mahadev\n\n🔔 Subscribe MindSpark for daily Hindi mythology shorts.",
     "tags": [
       "Kurukshetra",
       "Haryana",
@@ -31,6 +31,8 @@
       "temple of india",
       "Mystery",
       "Miracle",
+      "UnsolvedMystery",
+      "unsolved mystery",
       "Shorts",
       "Viral",
       "Trending",
@@ -45,12 +47,14 @@
       "indian mythology",
       "Hinduism",
       "Mahadev",
+      "HarHarMahadev",
+      "har har mahadev",
+      "Shiva",
       "खाटू श्याम जी (बर्बरीक): तीन बाणों से कुरुक्षेत्र जीतने वाला शीशदानी",
-      "mythology",
-      "history"
+      "mythology"
     ],
     "privacy": "public",
-    "seed": 278000,
+    "seed": 900751,
     "scenes_count": 10,
     "hashtags_list": [
       "#Kurukshetra",
@@ -68,6 +72,7 @@
       "#TempleOfIndia",
       "#Mystery",
       "#Miracle",
+      "#UnsolvedMystery",
       "#Shorts",
       "#Viral",
       "#Trending",
@@ -77,10 +82,12 @@
       "#SanatanDharma",
       "#IndianMythology",
       "#Hinduism",
-      "#Mahadev"
+      "#Mahadev",
+      "#HarHarMahadev",
+      "#Shiva"
     ]
   },
-  "timestamp": 1797309514,
+  "timestamp": 1797310079,
   "status": "pending_review",
-  "run_id": "49463672627"
+  "run_id": "49463798617"
 }

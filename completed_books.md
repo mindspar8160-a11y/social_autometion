@@ -159,4 +159,4 @@
 | 153 | 2026-12-14 | 2026-12-14_045900_vox_sati_daksha_yagya | Unknown | Productivity & Wisdom | https://youtu.be/Mxypv57R5PM |
 | 154 | 2026-12-14 | 2026-12-14_100104_vox_wiki_ | Unknown | Productivity & Wisdom | https://youtu.be/WNTX0uAqE6A |
 | 155 | 2026-12-14 | 2026-12-14_135124_vox_tulsi_shaligram | Unknown | Productivity & Wisdom | https://youtu.be/uO7FlU9dULA |
-| 156 | 2026-12-15 | 2026-12-15_043442_vox_barbarika_khatu_shyam_sheesh | Unknown | Productivity & Wisdom | https://youtu.be/X9CVkr4ANTk |
+| 156 | 2026-12-15 | 2026-12-15_044504_vox_barbarika_khatu_shyam_sheesh | Unknown | Productivity & Wisdom | https://youtu.be/tREwN7yrfu4 |
