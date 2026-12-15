@@ -161,3 +161,4 @@
 | 155 | 2026-12-14 | 2026-12-14_135124_vox_tulsi_shaligram | Unknown | Productivity & Wisdom | https://youtu.be/uO7FlU9dULA |
 | 156 | 2026-12-15 | 2026-12-15_044504_vox_barbarika_khatu_shyam_sheesh | Unknown | Productivity & Wisdom | https://youtu.be/tREwN7yrfu4 |
 | 157 | 2026-12-15 | 2026-12-15_094006_vox_jyotirlinga_mallikarjuna | Unknown | Productivity & Wisdom | https://youtu.be/Fs9SqEArZgM |
+| 158 | 2026-12-15 | 2026-12-15_123450_vox_shiva_parvati_vivah | Unknown | Productivity & Wisdom | https://youtu.be/Y6Xnb6fEfpM |
