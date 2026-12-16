@@ -166,3 +166,4 @@
 | 160 | 2026-12-16 | 2026-12-16_034942_vox_pabuji_rathore_deval_charani | Unknown | Productivity & Wisdom | https://youtu.be/F2NTCw-tyaA |
 | 161 | 2026-12-16 | 2026-12-16_074025_vox_veer_tejaji_vachan | Unknown | Productivity & Wisdom | https://youtu.be/_V0E3-Cxw8U |
 | 162 | 2026-12-16 | 2026-12-16_115431_vox_jyotirlinga_trimbakeshwar | Unknown | Productivity & Wisdom | https://youtu.be/MeSjYoF9QIE |
+| 163 | 2026-12-16 | 2026-12-16_153948_vox_pabuji_rathore_sacrifice | Unknown | Productivity & Wisdom | https://youtu.be/R2x6pqgy-j0 |
