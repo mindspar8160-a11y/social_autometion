@@ -165,3 +165,4 @@
 | 159 | 2026-12-15 | 2026-12-15_133115_vox_shakti_peeth_nashik_bhadrakali | Unknown | Productivity & Wisdom | https://youtu.be/RlsjriuaseU |
 | 160 | 2026-12-16 | 2026-12-16_034942_vox_pabuji_rathore_deval_charani | Unknown | Productivity & Wisdom | https://youtu.be/F2NTCw-tyaA |
 | 161 | 2026-12-16 | 2026-12-16_074025_vox_veer_tejaji_vachan | Unknown | Productivity & Wisdom | https://youtu.be/_V0E3-Cxw8U |
+| 162 | 2026-12-16 | 2026-12-16_115431_vox_jyotirlinga_trimbakeshwar | Unknown | Productivity & Wisdom | https://youtu.be/MeSjYoF9QIE |
