@@ -3598,5 +3598,13 @@
     "seed": 200848,
     "engine": "vox",
     "video_key": "2026-12-16_155005_vox_ganesha_pratham_pujya"
+  },
+  {
+    "topic_id": "vaishno_devi_trikuta",
+    "topic_title": "वैष्णो देवी: त्रिकूट पर्वत की कथा",
+    "date": "2026-12-17",
+    "seed": 620960,
+    "engine": "vox",
+    "video_key": "2026-12-17_033704_vox_vaishno_devi_trikuta"
   }
 ]

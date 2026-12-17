@@ -167,3 +167,4 @@
 | 161 | 2026-12-16 | 2026-12-16_074025_vox_veer_tejaji_vachan | Unknown | Productivity & Wisdom | https://youtu.be/_V0E3-Cxw8U |
 | 162 | 2026-12-16 | 2026-12-16_115431_vox_jyotirlinga_trimbakeshwar | Unknown | Productivity & Wisdom | https://youtu.be/MeSjYoF9QIE |
 | 163 | 2026-12-16 | 2026-12-16_155005_vox_ganesha_pratham_pujya | Unknown | Productivity & Wisdom | https://youtu.be/0okWmKItRy4 |
+| 164 | 2026-12-17 | 2026-12-17_033704_vox_vaishno_devi_trikuta | Unknown | Productivity & Wisdom | https://youtu.be/IUqhhebzh20 |
