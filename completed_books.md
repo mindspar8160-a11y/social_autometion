@@ -174,3 +174,4 @@
 | 168 | 2026-12-18 | 2026-12-18_035249_vox_shakti_peeth_shri_shail | Unknown | Productivity & Wisdom | https://youtu.be/Ssx74b58xRA |
 | 169 | 2026-12-18 | 2026-12-18_114903_vox_gajendra_moksha | Unknown | Productivity & Wisdom | https://youtu.be/XlNrT8sTXO8 |
 | 170 | 2026-12-18 | 2026-12-18_124634_vox_rama_ravana_yuddh | Unknown | Productivity & Wisdom | https://youtu.be/KO1Yg1hL6Z8 |
+| 171 | 2026-12-18 | 2026-12-18_153637_vox_krishna_govardhan | Unknown | Productivity & Wisdom | https://youtu.be/oSqmDwEE9Aw |
