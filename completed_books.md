@@ -171,4 +171,4 @@
 | 165 | 2026-12-17 | 2026-12-17_113816_vox_draupadi_cheerharan_krishna | Unknown | Productivity & Wisdom | https://youtu.be/LHHvycRcqnA |
 | 166 | 2026-12-17 | 2026-12-17_124457_vox_brihadisvara_shadow_mystery | Unknown | Productivity & Wisdom | https://youtu.be/guVIeTKy5wk |
 | 167 | 2026-12-17 | 2026-12-17_154953_vox_baji_prabhu_pawankhind | Unknown | Productivity & Wisdom | https://youtu.be/aBPo7mxyo-s |
-| 168 | 2026-12-18 | 2026-12-18_034328_vox_shabari_ram | Unknown | Productivity & Wisdom | https://youtu.be/2WMaV8FHJow |
+| 168 | 2026-12-18 | 2026-12-18_035249_vox_shakti_peeth_shri_shail | Unknown | Productivity & Wisdom | https://youtu.be/Ssx74b58xRA |
