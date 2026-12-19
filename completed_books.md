@@ -177,3 +177,4 @@
 | 171 | 2026-12-18 | 2026-12-18_153637_vox_krishna_govardhan | Unknown | Productivity & Wisdom | https://youtu.be/oSqmDwEE9Aw |
 | 172 | 2026-12-19 | 2026-12-19_034838_vox_bal_hanuman_sun | Unknown | Productivity & Wisdom | https://youtu.be/DPF1RcGkRE0 |
 | 173 | 2026-12-19 | 2026-12-19_113819_vox_krishna_sudama_sandipani | Unknown | Productivity & Wisdom | https://youtu.be/y_3weFHBaIE |
+| 174 | 2026-12-19 | 2026-12-19_124051_vox_samudra_manthan_halahal | Unknown | Productivity & Wisdom | https://youtu.be/hJ5uqt4dGOI |
