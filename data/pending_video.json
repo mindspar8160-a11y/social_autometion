@@ -1,20 +1,21 @@
 {
-  "dir_name": "2026-12-20_124355_vox_yayati_puru_yauvan_tyag",
-  "file_id": "BAACAgUAAxkDAAIE62snzqr7g5Y3u0lWBeQngA3BUk8SAAJiJgACM5dBVdLJKyIw2uGjPQQ",
-  "file_unique_id": "AgADYiYAAjOXQVU",
-  "message_id": 1259,
-  "caption": "🎬 *New Reel Ready for Review!*\n\n🔱 *🔱 राजा ययाति का अद्भुत त्याग | पुरु की वीरता #Shorts #Krishna #JaiShriKrishna*\n\n🎨 *MindSpark SVG VoxEditorial Shorts*\n📖 *Topic:* राजा ययाति और पुत्र पुरु: बुढ़ापे के बदले जवानी का त्याग\n⏱️ *Duration:* 57.9s | 9:16 Vertical\n🎙️ Voice: edge-tts 10/10 | fallback: voicestudio failed (No module named omnivoice.models) | hi-IN-MadhurNeural\n\n👉 Tap *PASS* button to upload immediately to YouTube!",
+  "dir_name": "2026-12-20_153444_vox_durga_mahishasura",
+  "file_id": "BAACAgUAAxkDAAIE7Wsn9kCUktk4UbCRDXnAkVKQ6UlfAAJBJwACnrNBVV89n_-sAAE9hj0E",
+  "file_unique_id": "AgADQScAAp6zQVU",
+  "message_id": 1261,
+  "caption": "🎬 *New Reel Ready for Review!*\n\n🔱 *🔱 माँ दुर्गा का अंतिम प्रहार | Mahishasur Mardini Story #Shorts #DeviMaa #MataRani*\n\n🎨 *MindSpark SVG VoxEditorial Shorts*\n📖 *Topic:* माँ दुर्गा और महिषासुर मर्दन\n⏱️ *Duration:* 43.7s | 9:16 Vertical\n🎙️ Voice: edge-tts 10/10 | fallback: voicestudio failed (No module named omnivoice.models) | hi-IN-MadhurNeural\n\n👉 Tap *PASS* button to upload immediately to YouTube!",
   "meta": {
     "mode": "myth",
     "engine": "vox",
-    "topic": "राजा ययाति और पुत्र पुरु: बुढ़ापे के बदले जवानी का त्याग",
-    "title": "🔱 राजा ययाति का अद्भुत त्याग | पुरु की वीरता #Shorts #Krishna #JaiShriKrishna",
-    "description": "राजा ययाति और पुत्र पुरु: बुढ़ापे के बदले जवानी का त्याग\n\n#Radhe #Mystery #Miracle #UnsolvedMystery #Viral #Trending #Reels #YouTubeShorts #HinduMythology #SanatanDharma #IndianMythology #Hinduism #Mahadev #HarHarMahadev #Shiva #Bhakti #IndianHistory #Bharat #Spiritual #Devotional\n\n🔔 Subscribe MindSpark for daily Hindi mythology shorts.",
+    "topic": "माँ दुर्गा और महिषासुर मर्दन",
+    "title": "🔱 माँ दुर्गा का अंतिम प्रहार | Mahishasur Mardini Story #Shorts #DeviMaa #MataRani",
+    "description": "माँ दुर्गा और महिषासुर मर्दन\n\n#Navratri #Mystery #Miracle #UnsolvedMystery #Viral #Trending #Reels #YouTubeShorts #HinduMythology #SanatanDharma #IndianMythology #Hinduism #Mahadev #HarHarMahadev #Shiva #Bhakti #IndianHistory #Bharat #Spiritual #Devotional\n\n🔔 Subscribe MindSpark for daily Hindi mythology shorts.",
     "tags": [
-      "Krishna",
-      "JaiShriKrishna",
-      "jai shri krishna",
-      "Radhe",
+      "DeviMaa",
+      "devi maa",
+      "MataRani",
+      "mata rani",
+      "Navratri",
       "Mystery",
       "Miracle",
       "UnsolvedMystery",
@@ -46,16 +47,18 @@
       "mind spark",
       "HindiStories",
       "hindi stories",
-      "राजा ययाति और पुत्र पुरु: बुढ़ापे के बदले जवानी का त्याग",
-      "mythology"
+      "माँ दुर्गा और महिषासुर मर्दन",
+      "mythology",
+      "history",
+      "hindi mythology"
     ],
     "privacy": "public",
-    "seed": 632126,
+    "seed": 880855,
     "scenes_count": 10,
     "hashtags_list": [
-      "#Krishna",
-      "#JaiShriKrishna",
-      "#Radhe",
+      "#DeviMaa",
+      "#MataRani",
+      "#Navratri",
       "#Mystery",
       "#Miracle",
       "#UnsolvedMystery",
@@ -80,7 +83,7 @@
       "#HindiStories"
     ]
   },
-  "timestamp": 1797770922,
+  "timestamp": 1797781057,
   "status": "pending_review",
-  "run_id": "50626338524"
+  "run_id": "50644249057"
 }
