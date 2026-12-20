@@ -181,3 +181,4 @@
 | 175 | 2026-12-19 | 2026-12-19_154036_vox_hanuman_sindoor | Unknown | Productivity & Wisdom | https://youtu.be/i6JYnVMjr5Q |
 | 176 | 2026-12-20 | 2026-12-20_035201_vox_drona_eklavya | Unknown | Productivity & Wisdom | https://youtu.be/UN-QTS4sD0I |
 | 177 | 2026-12-20 | 2026-12-20_073742_vox_bhishma_sharashaiya_uttarayan | Unknown | Productivity & Wisdom | https://youtu.be/VAJY-qARdZM |
+| 178 | 2026-12-20 | 2026-12-20_113827_vox_shakti_peeth_shondesh_narmada | Unknown | Productivity & Wisdom | https://youtu.be/3wtMXvplcO4 |
