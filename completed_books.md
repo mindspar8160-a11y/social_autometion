@@ -187,4 +187,4 @@
 | 181 | 2026-12-21 | 2026-12-21_040400_vox_ashwatthama_gem | Unknown | Productivity & Wisdom | https://youtu.be/sg92c1w_aG8 |
 | 182 | 2026-12-21 | 2026-12-21_075251_vox_shakti_peeth_vimala_puri | Unknown | Productivity & Wisdom | https://youtu.be/5u92ve6vMPw |
 | 183 | 2026-12-21 | 2026-12-21_115357_vox_hanuman_lanka_dahan | Unknown | Productivity & Wisdom | https://youtu.be/IUlD1Lhh3ZQ |
-| 184 | 2026-12-21 | 2026-12-21_154741_vox_aai_mogal_bhaguda_parcha | Unknown | Productivity & Wisdom | https://youtu.be/2LICCWO2sq0 |
+| 184 | 2026-12-21 | 2026-12-21_155757_vox_prahlada_holika | Unknown | Productivity & Wisdom | https://youtu.be/r94upCOLXJ4 |
