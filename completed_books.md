@@ -186,3 +186,4 @@
 | 180 | 2026-12-20 | 2026-12-20_153444_vox_durga_mahishasura | Unknown | Productivity & Wisdom | https://youtu.be/A5OXr6exhNQ |
 | 181 | 2026-12-21 | 2026-12-21_040400_vox_ashwatthama_gem | Unknown | Productivity & Wisdom | https://youtu.be/sg92c1w_aG8 |
 | 182 | 2026-12-21 | 2026-12-21_075251_vox_shakti_peeth_vimala_puri | Unknown | Productivity & Wisdom | https://youtu.be/5u92ve6vMPw |
+| 183 | 2026-12-21 | 2026-12-21_115357_vox_hanuman_lanka_dahan | Unknown | Productivity & Wisdom | https://youtu.be/IUlD1Lhh3ZQ |
