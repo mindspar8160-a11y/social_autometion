@@ -189,3 +189,4 @@
 | 183 | 2026-12-21 | 2026-12-21_115357_vox_hanuman_lanka_dahan | Unknown | Productivity & Wisdom | https://youtu.be/IUlD1Lhh3ZQ |
 | 184 | 2026-12-21 | 2026-12-21_155757_vox_prahlada_holika | Unknown | Productivity & Wisdom | https://youtu.be/r94upCOLXJ4 |
 | 185 | 2026-12-22 | 2026-12-22_035858_vox_puri_jagannath_7_mysteries | Unknown | Productivity & Wisdom | https://youtu.be/HDIDZ420ZhE |
+| 186 | 2026-12-22 | 2026-12-22_074738_vox_jatayu_sacrifice | Unknown | Productivity & Wisdom | https://youtu.be/6Z7o1pLrqBg |
