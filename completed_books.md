@@ -195,3 +195,4 @@
 | 189 | 2026-12-23 | 2026-12-23_035830_vox_shakti_peeth_jogadya_kshirgram | Unknown | Productivity & Wisdom | https://youtu.be/PfEPKm94c_U |
 | 190 | 2026-12-23 | 2026-12-23_074722_vox_jyotirlinga_somnath | Unknown | Productivity & Wisdom | https://youtu.be/8x-OHBSaaZQ |
 | 191 | 2026-12-23 | 2026-12-23_114811_vox_barbarika_sheesh_daan | Unknown | Productivity & Wisdom | https://youtu.be/T5wtAUy4z10 |
+| 192 | 2026-12-23 | 2026-12-23_154537_vox_shakti_peeth_harsiddhi_ujjain | Unknown | Productivity & Wisdom | https://youtu.be/uny9ONO3SVU |
