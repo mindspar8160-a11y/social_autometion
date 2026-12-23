@@ -192,3 +192,4 @@
 | 186 | 2026-12-22 | 2026-12-22_074738_vox_jatayu_sacrifice | Unknown | Productivity & Wisdom | https://youtu.be/6Z7o1pLrqBg |
 | 187 | 2026-12-22 | 2026-12-22_125045_vox_karna_parashurama | Unknown | Productivity & Wisdom | https://youtu.be/D6AxrW8cwm0 |
 | 188 | 2026-12-22 | 2026-12-22_154658_vox_dadhichi_asthi_daan | Unknown | Productivity & Wisdom | https://youtu.be/aOISk0j6pzw |
+| 189 | 2026-12-23 | 2026-12-23_034732_vox_shakti_peeth_harsiddhi_ujjain | Unknown | Productivity & Wisdom | https://youtu.be/_2aXcFWX89s |
