@@ -199,4 +199,4 @@
 | 193 | 2026-12-24 | 2026-12-24_040119_vox_matsya_avatar | Unknown | Productivity & Wisdom | https://youtu.be/ZG6tGTqGObI |
 | 194 | 2026-12-24 | 2026-12-24_074827_vox_chamunda_chanda_munda | Unknown | Productivity & Wisdom | https://youtu.be/xiFm29mC2J4 |
 | 195 | 2026-12-24 | 2026-12-24_114915_vox_shiva_kali_tandav | Unknown | Productivity & Wisdom | https://youtu.be/KeuiO56NF58 |
-| 196 | 2026-12-24 | 2026-12-24_154528_vox_shakti_peeth_srisailam | Unknown | Productivity & Wisdom | https://youtu.be/qOMlrIku0Z8 |
+| 196 | 2026-12-24 | 2026-12-24_155518_vox_shabari_ram | Unknown | Productivity & Wisdom | https://youtu.be/_O5BLg3K4mk |
