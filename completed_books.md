@@ -203,3 +203,4 @@
 | 197 | 2026-12-25 | 2026-12-25_035856_vox_krishna_sudarshan_chakra_secret | Unknown | Productivity & Wisdom | https://youtu.be/aw5eumh5SYg |
 | 198 | 2026-12-25 | 2026-12-25_074850_vox_jyotirlinga_omkareshwar | Unknown | Productivity & Wisdom | https://youtu.be/soM4E1Yw0o4 |
 | 199 | 2026-12-25 | 2026-12-25_114901_vox_vaishno_devi_trikuta | Unknown | Productivity & Wisdom | https://youtu.be/QyqgKdIi9Cw |
+| 200 | 2026-12-25 | 2026-12-25_124642_vox_hanuman_sanjeevani | Unknown | Productivity & Wisdom | https://youtu.be/nE-8nNJYgFY |
