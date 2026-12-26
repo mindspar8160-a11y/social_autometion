@@ -207,3 +207,4 @@
 | 201 | 2026-12-25 | 2026-12-25_155412_vox_krishna_arjuna_gita | Unknown | Productivity & Wisdom | https://youtu.be/bKrJD3w9ZFY |
 | 202 | 2026-12-26 | 2026-12-26_034252_vox_maharshi_dadhichi_asthi_daan | Unknown | Productivity & Wisdom | https://youtu.be/C1oU3Ru0SxM |
 | 203 | 2026-12-26 | 2026-12-26_074248_vox_jyotirlinga_kashi_vishwanath | Unknown | Productivity & Wisdom | https://youtu.be/4fit31y5wG8 |
+| 204 | 2026-12-26 | 2026-12-26_114316_vox_bhishma_pratigya | Unknown | Productivity & Wisdom | https://youtu.be/yFOPk5hofGQ |
