@@ -209,3 +209,4 @@
 | 203 | 2026-12-26 | 2026-12-26_074248_vox_jyotirlinga_kashi_vishwanath | Unknown | Productivity & Wisdom | https://youtu.be/4fit31y5wG8 |
 | 204 | 2026-12-26 | 2026-12-26_114316_vox_bhishma_pratigya | Unknown | Productivity & Wisdom | https://youtu.be/yFOPk5hofGQ |
 | 205 | 2026-12-26 | 2026-12-26_154327_vox_karna_kavach_kundal | Unknown | Productivity & Wisdom | https://youtu.be/mICwf8imUzI |
+| 206 | 2026-12-27 | 2026-12-27_095848_vox_ganesha_mahabharat_lekhan | Unknown | Productivity & Wisdom | https://youtu.be/T5QPtdM_fug |
