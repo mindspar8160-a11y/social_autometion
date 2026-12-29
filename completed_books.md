@@ -214,3 +214,4 @@
 | 208 | 2026-12-28 | 2026-12-28_111318_vox_kedarnath_bheem_shila_miracle | Unknown | Productivity & Wisdom | https://youtu.be/-A_Upkudg_I |
 | 209 | 2026-12-28 | 2026-12-28_150059_vox_brahma_pushkar_shap | Unknown | Productivity & Wisdom | https://youtu.be/n-VBP2kDmjo |
 | 210 | 2026-12-29 | 2026-12-29_104806_vox_krishna_govardhan | Unknown | Productivity & Wisdom | https://youtu.be/ujimUZTdts8 |
+| 211 | 2026-12-29 | 2026-12-29_143726_vox_aai_gel_mata_satya | Unknown | Productivity & Wisdom | https://youtu.be/NiLBOh0ikr4 |
