@@ -218,3 +218,4 @@
 | 212 | 2026-12-29 | 2026-12-29_155824_vox_shakti_peeth_vaidyanath_jayadurga | Unknown | Productivity & Wisdom | https://youtu.be/R0YxgwySbfE |
 | 213 | 2026-12-30 | 2026-12-30_102757_vox_dwarka_underwater_golden_city | Unknown | Productivity & Wisdom | https://youtu.be/8UwlEwqn4Tc |
 | 214 | 2026-12-30 | 2026-12-30_142837_vox_ashapura_mata_kutch | Unknown | Productivity & Wisdom | https://youtu.be/Fgha6w0pUww |
+| 215 | 2026-12-30 | 2026-12-30_153229_vox_veer_vachhara_dada | Unknown | Productivity & Wisdom | https://youtu.be/xetgDyF9Syg |
