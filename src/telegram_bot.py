@@ -24,6 +24,7 @@ if str(ROOT / "src") not in sys.path:
 from common import ROOT, load_env, jload, jsave
 import youtube_upload
 import instagram_upload
+import buffer_upload
 
 load_env()
 instagram_upload.BOT_LOOP_ACTIVE = True
@@ -361,24 +362,27 @@ def handle_pass_async(chat_id, target_dir_name=None, message_obj=None):
         print(f"[YouTube Upload Error]: {yt_err}")
 
     # --- 4B. Instagram Upload (Runs even if YouTube failed!) ---
-    has_ig_creds = bool(os.environ.get("IG_USERNAME") or os.environ.get("IG_ACCESS_TOKEN") or os.environ.get("IG_GRAPH_ACCESS_TOKEN"))
+    has_buffer = bool((os.environ.get("BUFFER_API_KEY") or "").strip())
+    has_ig_creds = has_buffer or bool(os.environ.get("IG_USERNAME") or os.environ.get("IG_ACCESS_TOKEN") or os.environ.get("IG_GRAPH_ACCESS_TOKEN"))
     if has_ig_creds:
         try:
+            uploader_name = "Buffer" if has_buffer else "Instagram"
             if status_msg_id:
                 edit_msg(chat_id, status_msg_id, (
                     f"⚙️ *WORK IN PROGRESS: Uploading to Instagram*\n\n"
                     f"📌 *Video:* `{target_dir.name}`\n"
                     f"🎬 *Title:* {title}\n\n"
                     f"📊 *Progress:* `[{get_progress_bar(70)}] 70%`\n"
-                    f"💬 *Status:* Publishing Reel to Instagram..."
+                    f"💬 *Status:* Publishing Reel to Instagram via {uploader_name}..."
                 ))
-            ig_url = instagram_upload.upload_reel(
+            uploader = buffer_upload if has_buffer else instagram_upload
+            ig_url = uploader.upload_reel(
                 target_dir / "final.mp4",
                 meta=meta,
                 book_title=meta.get("book", target_dir.name)
             )
             if not ig_url:
-                ig_err = getattr(instagram_upload, "LAST_ERROR", None) or "Upload skipped or returned empty URL"
+                ig_err = getattr(uploader, "LAST_ERROR", None) or "Upload skipped or returned empty URL"
         except Exception as ig_e:
             ig_err = str(ig_e)
             print(f"[Instagram Upload Error]: {ig_err}")
