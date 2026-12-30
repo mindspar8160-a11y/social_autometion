@@ -14,6 +14,7 @@ Optional:
 """
 
 import os
+import re
 import sys
 import json
 import time
@@ -35,7 +36,10 @@ except Exception:
     pass
 
 BUFFER_GRAPHQL_ENDPOINT = "https://api.buffer.com"
+BUFFER_RELEASE_TAG = "buffer-media"
+BUFFER_MAX_KEEP_ASSETS = 5
 UA = {"User-Agent": "Mozilla/5.0"}
+LAST_ERROR: Optional[str] = None
 
 
 def _tg_send(text: str) -> None:
@@ -77,10 +81,94 @@ def _check_public_video(url: str) -> bool:
         return False
 
 
+def _upload_to_github_release(video_path: Path) -> str:
+    """Uploads MP4 as an asset on a rolling public GitHub Release and returns a direct download URL."""
+    token = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
+    repo = (os.environ.get("GITHUB_REPOSITORY") or "").strip()
+    if not token or not repo:
+        raise RuntimeError("GITHUB_TOKEN or GITHUB_REPOSITORY not set.")
+
+    api_headers = {
+        "Authorization": f"Bearer {token}",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "mindspark-buffer-uploader",
+    }
+
+    # 1. Get or create the rolling release tag
+    rel_url = f"https://api.github.com/repos/{repo}/releases/tags/{BUFFER_RELEASE_TAG}"
+    r = requests.get(rel_url, headers=api_headers, timeout=30)
+    if r.status_code == 404:
+        create_res = requests.post(
+            f"https://api.github.com/repos/{repo}/releases",
+            headers=api_headers,
+            json={
+                "tag_name": BUFFER_RELEASE_TAG,
+                "name": "Temporary Buffer Reel Media",
+                "body": "Rolling temporary MP4 assets used by Buffer API to publish Instagram Reels.",
+                "draft": False,
+                "prerelease": True,
+            },
+            timeout=30,
+        )
+        if create_res.status_code not in (200, 201):
+            raise RuntimeError(f"Failed to create GitHub Release ({create_res.status_code}): {create_res.text[:200]}")
+        release = create_res.json()
+    elif r.status_code == 200:
+        release = r.json()
+    else:
+        raise RuntimeError(f"Failed to fetch GitHub Release ({r.status_code}): {r.text[:200]}")
+
+    upload_base = release["upload_url"].split("{", 1)[0]
+    raw_name = re.sub(r"[^a-zA-Z0-9._-]+", "_", f"{video_path.parent.name}_{int(time.time())}.mp4")
+    asset_name = f"reel_{raw_name}"[:120]
+    if not asset_name.endswith(".mp4"):
+        asset_name += ".mp4"
+
+    # 2. Upload the MP4 asset
+    with open(video_path, "rb") as f:
+        up_res = requests.post(
+            f"{upload_base}?name={asset_name}",
+            headers={
+                **api_headers,
+                "Content-Type": "video/mp4",
+            },
+            data=f,
+            timeout=300,
+        )
+    if up_res.status_code not in (200, 201):
+        raise RuntimeError(f"GitHub Release asset upload failed ({up_res.status_code}): {up_res.text[:200]}")
+
+    download_url = up_res.json().get("browser_download_url", "")
+    if not download_url:
+        raise RuntimeError("GitHub Release upload returned no browser_download_url.")
+
+    # 3. Clean up old assets so storage stays tiny (keep newest BUFFER_MAX_KEEP_ASSETS)
+    try:
+        existing = release.get("assets") or []
+        if len(existing) >= BUFFER_MAX_KEEP_ASSETS:
+            existing.sort(key=lambda a: a.get("created_at", ""), reverse=True)
+            for old in existing[BUFFER_MAX_KEEP_ASSETS - 1:]:
+                old_id = old.get("id")
+                if old_id:
+                    requests.delete(
+                        f"https://api.github.com/repos/{repo}/releases/assets/{old_id}",
+                        headers=api_headers,
+                        timeout=20,
+                    )
+    except Exception as ce:
+        print(f"[Buffer] Warning: cleanup of old GitHub Release assets failed: {ce}")
+
+    return download_url
+
+
 def upload_temp_video(video_path: Path) -> str:
     """Uploads MP4 to temporary hosts; returns the first URL that passes a direct-read check."""
     size_mb = video_path.stat().st_size / (1024 * 1024)
     print(f"[Buffer] Uploading video ({size_mb:.1f} MB) to temporary public host...")
+
+    def github_release() -> str:
+        return _upload_to_github_release(video_path)
 
     def litterbox() -> str:
         with open(video_path, "rb") as f:
@@ -136,6 +224,7 @@ def upload_temp_video(video_path: Path) -> str:
         return raw.replace("tmpfiles.org/", "tmpfiles.org/dl/")
 
     hosts = [
+        ("github-release", github_release),
         ("litterbox", litterbox),
         ("catbox", catbox),
         ("uguu", uguu),
@@ -321,44 +410,103 @@ def find_candidate_dirs(args: List[str]) -> List[Path]:
     return []
 
 
+def _extract_caption(meta: Optional[Dict[str, Any]], fallback_title: str = "") -> Tuple[str, str]:
+    """Builds (title, caption) from meta.json / plan.json (supports top-level and nested youtube dict)."""
+    m = meta or {}
+    y = m.get("youtube") if isinstance(m.get("youtube"), dict) else {}
+
+    title = (m.get("title") or y.get("title") or fallback_title or "").strip()
+    desc = (m.get("description") or y.get("description") or "").strip()
+    tags = m.get("tags") or y.get("tags") or []
+
+    if not title:
+        title = "सनातन गाथा | रहस्य और इतिहास"
+
+    clean_tags = []
+    seen = set()
+    for t in tags:
+        s = str(t).strip().lstrip("#").replace(" ", "")
+        if s and s.lower() not in seen:
+            seen.add(s.lower())
+            clean_tags.append(f"#{s}")
+    tag_str = " ".join(clean_tags[:25])
+    if not tag_str:
+        tag_str = "#sanatandharma #hindumythology #reels #viralreels #shorts"
+
+    caption = f"{title}\n\n{desc}\n\n{tag_str}".strip()
+    return title, caption[:2100]
+
+
+def _load_dir_meta(d: Path) -> Dict[str, Any]:
+    for fname in ("meta.json", "plan.json"):
+        fpath = d / fname
+        if fpath.exists():
+            try:
+                data = json.loads(fpath.read_text(encoding="utf-8"))
+                if isinstance(data, dict):
+                    return data
+            except Exception:
+                pass
+    return {}
+
+
+def upload_reel(video_path, meta: Optional[Dict[str, Any]] = None, book_title: Optional[str] = None, progress_callback=None) -> Optional[str]:
+    """Uploads an MP4 Reel via Buffer GraphQL API. Returns status string/post ref on success, or None on failure."""
+    global LAST_ERROR
+    LAST_ERROR = None
+
+    video_file = Path(video_path)
+    if not video_file.exists():
+        LAST_ERROR = f"Video not found: {video_file}"
+        print(f"[Buffer] {LAST_ERROR}")
+        return None
+
+    api_key = (os.environ.get("BUFFER_API_KEY") or "").strip().strip('"').strip("'")
+    if not api_key:
+        LAST_ERROR = "BUFFER_API_KEY is not set"
+        print(f"[Buffer] {LAST_ERROR}")
+        return None
+
+    try:
+        if progress_callback:
+            progress_callback(10)
+
+        pref_id = (os.environ.get("BUFFER_CHANNEL_ID") or "").strip() or None
+        channel_id, channel_name = get_instagram_channel(api_key, pref_id)
+        print(f"[Buffer] Target Instagram Channel: {channel_name} (ID: {channel_id})")
+
+        title, caption = _extract_caption(meta or _load_dir_meta(video_file.parent), fallback_title=book_title or "")
+
+        if progress_callback:
+            progress_callback(40)
+
+        public_url = upload_temp_video(video_file)
+
+        if progress_callback:
+            progress_callback(80)
+
+        print(f"[Buffer] Publishing Reel to Instagram ({channel_name})...")
+        post = publish_reel(api_key, channel_id, public_url, caption)
+        post_id = post.get("id", "ok")
+
+        if progress_callback:
+            progress_callback(100)
+
+        print(f"🎉 SUCCESS! Instagram Reel published successfully via Buffer! (Post ID: {post_id})")
+        return f"Published via Buffer (@{channel_name}, Post ID: {post_id})"
+    except Exception as e:
+        LAST_ERROR = str(e)
+        print(f"[Buffer] ❌ Error publishing Reel via Buffer: {e}")
+        return None
+
+
 def upload_directory(d: Path, api_key: str, channel_id: str, channel_name: str):
     video_file = d / "final.mp4"
     if not video_file.exists():
         return
 
-    # Build Caption (Title + Description + Hashtags)
-    title = ""
-    desc = ""
-    tags = []
-    meta_file = d / "meta.json"
-    plan_file = d / "plan.json"
-    if meta_file.exists():
-        try:
-            m = json.loads(meta_file.read_text(encoding="utf-8"))
-            y = m.get("youtube", {})
-            title = y.get("title", "")
-            desc = y.get("description", "")
-            tags = y.get("tags", [])
-        except Exception:
-            pass
-    elif plan_file.exists():
-        try:
-            p = json.loads(plan_file.read_text(encoding="utf-8"))
-            y = p.get("youtube", {})
-            title = y.get("title", "")
-            desc = y.get("description", "")
-            tags = y.get("tags", [])
-        except Exception:
-            pass
-
-    if not title:
-        title = "सनातन गाथा | रहस्य और इतिहास"
-
-    tag_str = " ".join([f"#{t.replace(' ', '')}" for t in tags if t])
-    if not tag_str:
-        tag_str = "#sanatandharma #hindumythology #reels #viralreels #shorts"
-
-    caption = f"{title}\n\n{desc}\n\n{tag_str}".strip()
+    meta = _load_dir_meta(d)
+    title, caption = _extract_caption(meta)
 
     print("=" * 60)
     print("🚀 STARTING INSTAGRAM REEL UPLOAD VIA BUFFER")
@@ -401,13 +549,18 @@ def main():
     channel_id, channel_name = get_instagram_channel(api_key, pref_id)
     print(f"[Buffer] Target Instagram Channel: {channel_name} (ID: {channel_id})")
 
+    failed = False
     for d in candidate_dirs:
         try:
             upload_directory(d, api_key, channel_id, channel_name)
         except Exception as e:
+            failed = True
             err_msg = f"❌ Instagram upload via Buffer failed for {d.name}: {e}"
             print(f"[Buffer] {err_msg}")
             _tg_send(err_msg)
+
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
