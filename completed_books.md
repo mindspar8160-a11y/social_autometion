@@ -220,3 +220,4 @@
 | 214 | 2026-12-30 | 2026-12-30_142837_vox_ashapura_mata_kutch | Unknown | Productivity & Wisdom | https://youtu.be/Fgha6w0pUww |
 | 215 | 2026-12-30 | 2026-12-30_153229_vox_veer_vachhara_dada | Unknown | Productivity & Wisdom | https://youtu.be/xetgDyF9Syg |
 | 216 | 2026-12-31 | 2026-12-31_103607_vox_baba_ramdevji_runicha | Unknown | Productivity & Wisdom | https://youtu.be/gOsyJ2e8j6Q |
+| 217 | 2027-01-01 | 2027-01-01_105043_vox_shiva_tandav | Unknown | Productivity & Wisdom | https://youtu.be/tq9BMECL8Bc |
