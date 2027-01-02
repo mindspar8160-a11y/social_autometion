@@ -223,3 +223,4 @@
 | 217 | 2027-01-01 | 2027-01-01_110052_vox_shakti_peeth_hinglaj | Unknown | Productivity & Wisdom | https://youtu.be/7B1w8bjCWRk |
 | 218 | 2027-01-01 | 2027-01-01_160150_vox_aai_khodiyar_miracle | Unknown | Productivity & Wisdom | https://youtu.be/V0XSneuU8PA |
 | 219 | 2027-01-02 | 2027-01-02_101642_vox_lepakshi_hanging_pillar | Unknown | Productivity & Wisdom | https://youtu.be/oe_sEGll5QM |
+| 220 | 2027-01-02 | 2027-01-02_142422_vox_hadi_rani_sheesh_daan | Unknown | Productivity & Wisdom | https://youtu.be/bfg9YsvJxTI |
